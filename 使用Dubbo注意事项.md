@@ -1,5 +1,7 @@
 zookeeper是注册中心，用来管理提供者和消费者的，包括软负载均衡等；DUBBO是一个SOA分布式框架，它也用到的ZOOKEEPER，其它的HADOOP等也用到的这个注册中心。
 
+**使用dubbo传递参数，参数必须实现序列化接口；**
+
 1、注册中心 zookeeper （动物园管理员）
   zookeeper最开始管理大数据(hadoop集群) 大象
   zookeeper可以搭建solr集群，可以管理dubbo；
