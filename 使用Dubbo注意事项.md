@@ -4,6 +4,7 @@ zookeeper是注册中心，用来管理提供者和消费者的，包括软负�
   zookeeper最开始管理大数据(hadoop集群) 大象
   zookeeper可以搭建solr集群，可以管理dubbo；
 
+2、服务提供方配置
 <!-- 配置Dubbo提供方 -->
 	<!-- 配置提供方的名称 计算名 -->
 	<dubbo:application name="babasport-service-product"/>
@@ -21,7 +22,17 @@ zookeeper是注册中心，用来管理提供者和消费者的，包括软负�
 	<!-- 暴露的接口 -->
 	<dubbo:service interface="cn.itcast.core.service.TestTbService" ref="testTbService"/>
 
+3、服务消费方配置
 
-
+	<!-- Dubbo的消费方 -->
+	<!-- 计算机名 -->
+	<dubbo:application name="babasport-console"/>
+	
+	<!-- 注册中心 -->
+	<dubbo:registry address="192.168.1.110:2181" protocol="zookeeper"/>
+	
+	<!-- 获取接口及实现类 -->
+	<dubbo:reference interface="cn.itcast.core.service.TestTbService" id="testTbService"/>
+	
 
 	
