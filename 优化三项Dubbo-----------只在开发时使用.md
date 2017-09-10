@@ -2,12 +2,12 @@
 （1）服务提供方配置
 <!-- 配置注册中心 -->
 <!-- dubbo:registry address="192.168.1.110:2181" protocol="zookeeper"/--> 
-<dubbo:registry protocol="N/A"/>
+<dubbo:registry **address="N/A"**/>
 
 （2）服务消费方配置
 <!-- 注册中心 -->
 <!-- dubbo:registry address="192.168.1.110:2181" protocol="zookeeper"/-->
-<dubbo:registry protocol="N/A"/>
+<dubbo:registry **address="N/A"**/>
 
 <!-- 获取接口及实现类 -->
 <!-- dubbo:reference interface="cn.itcast.core.service.TestTbService" id="testTbService"/-->
