@@ -22,9 +22,10 @@
 ### 三、Dubbo优化3 启动时不检查注册中心、服务提供方
 （1）启动的时候若检查注册中心和服务提供方，则服务启动的先后顺序必须是：
 zookeeper服务 ----> 服务提供方 -----> 服务消费方
+
 （2）若配置启动时不检查注册中心、服务提供方，则只有在服务调用的时候在回去检查；服务的启动先后顺序可以随便。
-	<!-- 注册中心 -->
-	<dubbo:registry address="192.168.1.110:2181" protocol="zookeeper" **check="false"**/>
+<!-- 注册中心 -->
+<dubbo:registry address="192.168.1.110:2181" protocol="zookeeper" **check="false"**/>
 	
-	<!-- 获取接口及实现类 -->
-	<dubbo:reference interface="cn.itcast.core.service.TestTbService" id="testTbService" **check="false"**/>
+<!-- 获取接口及实现类 -->
+<dubbo:reference interface="cn.itcast.core.service.TestTbService" id="testTbService" **check="false"**/>
