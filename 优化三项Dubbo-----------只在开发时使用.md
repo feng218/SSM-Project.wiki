@@ -12,7 +12,7 @@
 <!-- 获取接口及实现类 -->
 <!-- dubbo:reference interface="cn.itcast.core.service.TestTbService" id="testTbService"/-->
 <dubbo:reference interface="cn.itcast.core.service.TestTbService" id="testTbService"
-	url="dubbo://127.0.0.1:20880"/>
+	**url="dubbo://127.0.0.1:20880"**/>
 
 ### 二、Dubbo优化2 消费方的请求超时时间设置10分钟
 开发阶段经常调试处于debug模式，所以设置超时时间为10分钟；
